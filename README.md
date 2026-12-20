@@ -88,6 +88,17 @@ The final model achieved an R² score of approximately 98.48%, with an average a
 - Estimated flight price prediction.
 - User-friendly Streamlit interface.
 
+  ## 🖥️ Application Screenshots
+
+### Home Page
+![Flight Price Prediction Home Page](screenshots/home_page.png)
+
+### Flight Details Input
+![Flight Details Input Form](screenshots/input_form.png)
+
+### Prediction Result
+![Flight Price Prediction Result](screenshots/prediction_result.png)
+
 ## 📁 Project Structure
 
 ```text
