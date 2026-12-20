@@ -98,7 +98,7 @@ div[data-testid="stAlert"] {
 # 3. LOAD SAVED ML FILES
 # ==========================================
 
-model = joblib.load('random_forest_model.pkl')
+model = joblib.load('random_forest_model_small.pkl')
 encoder = joblib.load('encoding.pkl')
 feature_columns = joblib.load('feature_columns.pkl')
 
